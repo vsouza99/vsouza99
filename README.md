@@ -1,8 +1,22 @@
-## Olá, eu sou o Paulo Vitor 👋
+![neofetch](profile/neofetch.svg)
 
 Trabalho com tecnologia desde 2022, com suporte técnico, infraestrutura e implantação de sistemas. Hoje sou **Analista de Sistema** em Belém/PA, atuando com sustentação de sistemas, servidores Windows/Linux, redes e automação.
 
 Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** (Faci Wyden, 2025), com certificação **Google Cybersecurity** (2026). Meu foco atual de evolução é infraestrutura em nuvem **Azure** e segurança da informação. Também desenvolvo sites e sistemas web sob medida para pequenos negócios.
+
+## Projetos
+
+![Projetos](profile/projetos.svg)
+
+**Mais sobre cada projeto**
+
+**Landing Page — New Fotografia**: site institucional para estúdio de fotografia, entregue para cliente real.
+
+**Infraestrutura de Frotas (demo)**: showcase de infraestrutura DevOps com Docker, Nginx e CI/CD via Coolify.
+
+**App de Estoque**: sistema web de controle de estoque em JavaScript.
+
+**Coleta de Dados**: automação de coleta e tratamento de dados.
 
 ## O que eu faço
 
@@ -20,15 +34,13 @@ Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** (Faci Wyden, 2025),
 
 ## Tecnologias
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img align="center" alt="Linux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img align="center" alt="Windows" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg">
-  <img align="center" alt="Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-</div>
+![Tecnologias](profile/tecnologias.svg)
 
 ## Carreira
+
+![Carreira como git log](profile/carreira.svg)
+
+**O que fiz em cada função**
 
 **Analista de Sistema** — Print Solution, Belém/PA · set/2026 – atual
 - Sustentação e evolução de sistemas, suporte N2/N3
