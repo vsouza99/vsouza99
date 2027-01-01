@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="384" viewBox="0 0 900 384" font-family="ui-monospace,monospace"><rect width="900" height="384" rx="12" fill="#0d1117" stroke="#30363d"/><rect x="24" y="24" width="414" height="144" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="46" y="62" font-size="17" font-weight="bold" fill="#e6edf3" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Landing Page — New Fotografia</text>
+<text x="46" y="90" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Site para estúdio de fotografia, cliente real.</text>
+<text x="46" y="110" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"></text>
+<text x="46" y="146" font-size="13" fill="#2dd4bf">HTML · CSS</text>
+<text x="416" y="146" font-size="12" fill="#8b949e" text-anchor="end">#NewFotografia</text><rect x="462" y="24" width="414" height="144" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="484" y="62" font-size="17" font-weight="bold" fill="#e6edf3" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Infraestrutura de Frotas (demo)</text>
+<text x="484" y="90" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Docker, Nginx e CI/CD com Coolify.</text>
+<text x="484" y="110" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"></text>
+<text x="484" y="146" font-size="13" fill="#2dd4bf">Docker · Nginx · CI/CD</text>
+<text x="854" y="146" font-size="12" fill="#8b949e" text-anchor="end">#DevOps</text><rect x="24" y="192" width="414" height="144" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="46" y="230" font-size="17" font-weight="bold" fill="#e6edf3" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">App de Estoque</text>
+<text x="46" y="258" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Sistema web de controle de estoque.</text>
+<text x="46" y="278" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"></text>
+<text x="46" y="314" font-size="13" fill="#2dd4bf">JavaScript</text>
+<text x="416" y="314" font-size="12" fill="#8b949e" text-anchor="end">#Web</text><rect x="462" y="192" width="414" height="144" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="484" y="230" font-size="17" font-weight="bold" fill="#e6edf3" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Coleta de Dados</text>
+<text x="484" y="258" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">Automação de coleta e tratamento de dados.</text>
+<text x="484" y="278" font-size="13.5" fill="#8b949e" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"></text>
+<text x="484" y="314" font-size="13" fill="#2dd4bf">Python · Automação</text>
+<text x="854" y="314" font-size="12" fill="#8b949e" text-anchor="end">#Dados</text></svg>
